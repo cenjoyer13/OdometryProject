@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DroneControl/DroneControl.vcxproj" Id="af0634b9-91fe-491a-8c38-e883a4bd4d7a" />
+</Solution>
